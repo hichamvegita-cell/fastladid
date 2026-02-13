@@ -1,0 +1,7 @@
+{
+  "name": "Fast Ladid - Meknes",
+  "description": "Modern fast-food restaurant website for Fast Ladid in Meknes, featuring online ordering via WhatsApp, bilingual support (Arabic/French), and a full menu management system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
